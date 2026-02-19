@@ -372,12 +372,10 @@ python test.py
 
 ### File Structure
 ```
-Offroad_Advanced_Solution/
+kryten
 ├── train.py              # Training script
 ├── test.py               # Testing and evaluation
-├── dataset.py            # Dataset loader with augmentations
 ├── requirements.txt      # Python dependencies
-├── START_HERE.txt        # Quick start guide
 └── runs/
     ├── best_model.pth    # Trained model checkpoint
     └── train_stats/      # Training visualizations
